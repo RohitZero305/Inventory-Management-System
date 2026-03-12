@@ -1,0 +1,244 @@
+:root {
+	--primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+	--glass-bg: rgba(255, 255, 255, 0.95);
+	--text-dark: #2d3748;
+	--text-light: #718096;
+	--radius: 16px;
+}
+
+body {
+	font-family: 'Poppins', sans-serif;
+	background-color: #f8f9fa;
+	overflow-x: hidden;
+}
+
+/* Navbar */
+.navbar {
+	background: var(--glass-bg);
+	backdrop-filter: blur(10px);
+	box-shadow: 0 4px 30px rgba(0, 0, 0, 0.03);
+	padding: 15px 0;
+}
+
+.navbar-brand {
+	font-weight: 700;
+	font-size: 1.5rem;
+	color: #5a67d8 !important;
+	letter-spacing: -0.5px;
+}
+
+/* Hero Section */
+.hero-section {
+	padding: 80px 0 60px;
+	background: #fff;
+	position: relative;
+}
+
+.hero-title {
+	font-size: 3.5rem;
+	font-weight: 700;
+	color: var(--text-dark);
+	line-height: 1.2;
+	margin-bottom: 20px;
+}
+
+.hero-title span {
+	background: var(--primary-gradient);
+	-webkit-background-clip: text;
+	-webkit-text-fill-color: transparent;
+}
+
+.hero-subtitle {
+	font-size: 1.1rem;
+	color: var(--text-light);
+	margin-bottom: 40px;
+	font-weight: 400;
+}
+
+/* Login Selection Cards */
+.login-card-selector {
+	border: 2px solid #e2e8f0;
+	border-radius: var(--radius);
+	padding: 25px;
+	cursor: pointer;
+	transition: all 0.3s ease;
+	background: white;
+	text-align: left;
+	margin-bottom: 15px;
+	position: relative;
+	overflow: hidden;
+}
+
+.login-card-selector:hover {
+	border-color: #667eea;
+	transform: translateY(-5px);
+	box-shadow: 0 10px 25px rgba(102, 126, 234, 0.15);
+}
+
+.login-card-selector .icon-box {
+	width: 50px;
+	height: 50px;
+	border-radius: 12px;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	font-size: 1.5rem;
+	margin-bottom: 15px;
+}
+
+.icon-admin {
+	background: #e0e7ff;
+	color: #434190;
+}
+
+.icon-user {
+	background: #fff5f5;
+	color: #c53030;
+}
+
+/* Stats/Features Strip */
+.features-strip {
+	background: var(--primary-gradient);
+	color: white;
+	padding: 60px 0;
+	margin-top: 50px;
+	border-radius: 30px 30px 0 0;
+}
+
+.feature-box {
+	text-align: center;
+	padding: 20px;
+}
+
+.feature-box i {
+	font-size: 2.5rem;
+	margin-bottom: 15px;
+	opacity: 0.8;
+}
+
+/* Modal Styling */
+.modal-content {
+	border: none;
+	border-radius: 20px;
+	box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+}
+
+.modal-header {
+	border-bottom: 1px solid #f1f5f9;
+	padding: 25px;
+}
+
+.form-floating>.form-control:focus ~ label, .form-floating>.form-control:not(:placeholder-shown) 
+	~ label {
+	color: #667eea;
+}
+
+.form-control:focus {
+	border-color: #667eea;
+	box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.1);
+}
+
+.btn-gradient {
+	background: var(--primary-gradient);
+	border: none;
+	color: white;
+	padding: 12px;
+	font-weight: 600;
+	border-radius: 10px;
+	transition: 0.3s;
+}
+
+.btn-gradient:hover {
+	opacity: 0.9;
+	transform: scale(1.02);
+	color: white;
+}
+
+/* Floating Shapes for Decoration */
+.shape {
+	position: absolute;
+	border-radius: 50%;
+	z-index: 0;
+	filter: blur(80px);
+}
+
+.shape-1 {
+	width: 300px;
+	height: 300px;
+	background: rgba(102, 126, 234, 0.15);
+	top: -50px;
+	right: -50px;
+}
+
+.shape-2 {
+	width: 200px;
+	height: 200px;
+	background: rgba(237, 100, 166, 0.1);
+	bottom: 50px;
+	left: -50px;
+}
+
+/* Animation Styles for Toggle Switch */
+.form-toggle-container {
+	display: flex;
+	background: #f1f5f9;
+	border-radius: 50px;
+	position: relative;
+	margin-bottom: 25px;
+	padding: 5px;
+}
+
+.toggle-btn {
+	flex: 1;
+	text-align: center;
+	padding: 10px;
+	cursor: pointer;
+	z-index: 2;
+	font-weight: 600;
+	color: #718096;
+	transition: color 0.3s;
+	border: none;
+	background: transparent;
+}
+
+.toggle-btn.active {
+	color: white;
+}
+
+.toggle-bg {
+	position: absolute;
+	top: 5px;
+	left: 5px;
+	width: 50%; /* Starts at 50% width minus padding */
+	height: calc(100% - 10px);
+	background: linear-gradient(135deg, #FF6B6B 0%, #EE5D5D 100%);
+	border-radius: 40px;
+	transition: transform 0.3s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+	z-index: 1;
+}
+
+/* Move background to right when Register is active */
+.toggle-bg.move-right {
+	transform: translateX(calc(100% - 10px)); /* Adjust for padding */
+}
+
+/* Hide/Show Forms with Fade */
+.form-section {
+	display: none;
+	animation: fadeIn 0.4s ease-in-out;
+}
+
+.form-section.show {
+	display: block;
+}
+
+@
+keyframes fadeIn {from { opacity:0;
+	transform: translateY(10px);
+}
+
+to {
+	opacity: 1;
+	transform: translateY(0);
+}
+}

@@ -1,0 +1,72 @@
+/* Reset and Body Styling for Centering */
+body {
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	margin: 0;
+	background-color: #f4f7f6; /* Light grey background */
+	/* FLEXBOX CENTERING MAGIC */
+	display: flex;
+	justify-content: center; /* Horizontal Center */
+	align-items: center; /* Vertical Center */
+	min-height: 100vh; /* Full Screen Height */
+}
+
+/* Form Container Styling */
+.form-container {
+	width: 400px;
+	padding: 30px;
+	background-color: #fff; /* White Card */
+	border-radius: 10px;
+	box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1); /* Soft Shadow */
+}
+
+.form-group {
+	margin-bottom: 20px;
+}
+
+label {
+	display: block;
+	margin-bottom: 8px;
+	font-weight: 600;
+	color: #333;
+}
+
+/* Input Styling */
+input, select {
+	width: 100%;
+	padding: 10px;
+	border: 1px solid #ccc;
+	border-radius: 5px;
+	box-sizing: border-box;
+	font-size: 14px;
+}
+
+input:focus, select:focus {
+	outline: none;
+	border-color: #28a745;
+}
+
+/* Header Styling */
+h2 {
+	text-align: center;
+	color: #2c3e50;
+	margin-top: 0;
+	margin-bottom: 25px;
+}
+
+/* Button Styling */
+button {
+	background-color: #28a745;
+	color: white;
+	padding: 12px;
+	border: none;
+	border-radius: 5px;
+	width: 100%;
+	cursor: pointer;
+	font-size: 16px;
+	font-weight: bold;
+	transition: background 0.3s;
+}
+
+button:hover {
+	background-color: #218838;
+}
